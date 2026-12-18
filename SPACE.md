@@ -8,6 +8,8 @@ Space is a personal Windows browser built on Firefox. It's for one person and a 
 
 Web compatibility, video and extensions must keep working the way they do in Firefox, so don't remove engine features.
 
+For how to build the look (tokens, prefs and a recipe per component), see `SPACE-LOOK.md`.
+
 The interactive design mockup is at https://claude.ai/artifact/7bMU9d9VGGgw2iHhpCyUpe (board "Space — v2"; it replaces the older "Space — buildable version" board). This file is the written version of it.
 
 ## How to work

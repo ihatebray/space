@@ -8,7 +8,7 @@ Space is a personal Windows browser built on Firefox. It's for one person and a 
 
 Web compatibility, video and extensions must keep working the way they do in Firefox, so don't remove engine features.
 
-The interactive design mockup is at https://claude.ai/artifact/7bMU9d9VGGgw2iHhpCyUpe (board "Space — buildable version"). This file is the written version of it.
+The interactive design mockup is at https://claude.ai/artifact/7bMU9d9VGGgw2iHhpCyUpe (board "Space — v2"; it replaces the older "Space — buildable version" board). This file is the written version of it.
 
 ## How to work
 
@@ -119,3 +119,18 @@ Slides in from the right. Sections:
 8. Split view.
 9. Tab sleeping settings and look.
 10. Welcome page.
+
+## v2 changes (these win over anything above)
+
+- **Dark mode styles:** Graphite (default: neutral greys, frame `#1E1E20`, page `#262628`, floating surfaces `#2C2C2F`, text `#ECECEE`), Slate (cool), Mocha (warm) and True black. Light styles: Paper (default), Mist and Sand. Window tint is a 0–100% slider, kept low in dark mode so it stays neutral.
+- **Spaces:** separate groups of tabs (Personal, Work, Lisbon), each with its own colour. Switch them from the sidebar footer or the sidebar header menu. Essentials are shared across all spaces.
+- **Sidebar:** Expanded, Icons only (64px, labels fade out) or Auto-hide (slides in from the edge). Width is a 200–320px slider. The active tab gets an accent bar that springs in.
+- **Bottom dock** replaces the full-width bottom bar: a compact floating pill under the page in use with back, forward, reload, the address, bookmark and a tab count. No empty strip.
+- **Full-screen content:** pointing at the top edge slides the address bar down (nav buttons, address, split, customize). The left edge shows tabs, and the top-right corner shows Exit full-screen plus the window buttons. A small handle at the top centre hints at the pull-down.
+- **Command bar** (Ctrl K, or a click on the address bar): one search box for tabs, actions (split, full-screen, theme, customize, move space) and the web.
+- **Quick access dock:** a floating vertical pill. Icons magnify slightly on hover and show tooltips, and panels slide out next to it.
+- **Customize** has three tabs:
+  - **Look:** mode, style, accent (swatches, hue, per-space colour), material, window tint, corner roundness (0–24px), font (Segoe UI, Inter, Geist) and text size.
+  - **Layout:** presets (Space, Classic, Minimal, Compact), address bar position, tab placement, sidebar mode, side, width, space around the page, density, and dock, Essentials and title toggles.
+  - **Behaviour:** animation speed (Off, Calm, Normal, Snappy), tab sleeping, full-screen, split view, command bar, address bar shrinking, back and forward buttons, and close buttons.
+- **Motion:** one easing curve `cubic-bezier(.22,1,.36,1)` with a springier `cubic-bezier(.34,1.5,.64,1)` for small pops. All durations scale with the animation-speed setting and turn off with Windows reduced motion.
